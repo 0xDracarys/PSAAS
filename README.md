@@ -1,5 +1,7 @@
 # Futuristic Portfolio Website - Shubham Bhasker
 
+![PSAAS screenshot](docs/screenshot.png)
+
 A cutting-edge personal portfolio website featuring cyberpunk aesthetics, 3D animations, and comprehensive client management system.
 
 ## 🚀 Features
@@ -69,22 +71,22 @@ cp .env.example .env.local
 Add the following environment variables:
 \`\`\`env
 # Database
-MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/
+MONGODB_URI=your_mongodb_uri
 MONGODB_DB=portfolio_db
 
 # Authentication (when implementing)
-NEXTAUTH_SECRET=your-secret-key
+NEXTAUTH_SECRET=your_nextauth_secret
 NEXTAUTH_URL=http://localhost:3000
 
 # File Storage (when implementing)
-BLOB_READ_WRITE_TOKEN=your-vercel-blob-token
+BLOB_READ_WRITE_TOKEN=your_blob_read_write_token
 
 # Email Service (when implementing)
-RESEND_API_KEY=your-resend-api-key
+RESEND_API_KEY=your_resend_api_key
 
 # Admin Access (when implementing)
 ADMIN_EMAIL=admin@example.com
-ADMIN_PASSWORD=secure-password
+ADMIN_PASSWORD=your_admin_password
 \`\`\`
 
 4. **Run the development server**
@@ -336,5 +338,6 @@ If you encounter any issues or need help with setup:
 ---
 
 **"In cybersecurity, the smallest oversight can lead to the biggest breach. I build with security at the core, not as an afterthought."** - Shubham Bhasker
-#   T r i g g e r   d e p l o y m e n t  
+#   T r i g g e r   d e p l o y m e n t 
+ 
  
